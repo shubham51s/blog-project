@@ -9852,3 +9852,12 @@ img {
     margin-bottom: 9px;
   }
 }
+
+/* new */
+.ask-border {
+  border-color: var(--border-9);
+}
+
+.ask-bg-skeleton {
+  background-color: var(--border-9);
+}
