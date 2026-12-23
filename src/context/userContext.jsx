@@ -141,7 +141,7 @@ const UserProvider = ({ children }) => {
   };
 
   useEffect(() => {
-    getHealthStatus();
+    // getHealthStatus();
     refreshToken();
 
     window.addEventListener("visibilitychange", handleFocusChange);
