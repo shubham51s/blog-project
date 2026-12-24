@@ -1,6 +1,5 @@
 import { createContext, useContext, useEffect, useRef, useState } from "react";
-import { urlBasePath, urlBasePath2 } from "../constants/constant";
-import { useLocation, useNavigate } from "react-router-dom";
+import { urlBasePath } from "../constants/constant";
 import { FollowingContext } from "./followingContext";
 import { ListContext } from "./listContext";
 import { showToast } from "../utils/toaster";
@@ -12,9 +11,6 @@ import { appChannel } from "../utils/authChannel";
 const UserContext = createContext();
 
 const UserProvider = ({ children }) => {
-  const navigate = useNavigate();
-  const location = useLocation();
-  const healthTimeout = useRef();
   const { fetchFollowingAuthorIds } = useContext(FollowingContext);
   const { fetchMutedUsersAndPublications } = useContext(MuteContext);
   const { fetchFollowingPublicationIds } = useContext(PublicationContext);
@@ -29,29 +25,6 @@ const UserProvider = ({ children }) => {
   const [isShowMenu, setIsShowMenu] = useState(localStorage.hasOwnProperty("isShowMenu") ? JSON.parse(localStorage.getItem("isShowMenu")) : true); // to toggle left side menu bar
   const lastDataFetched = useRef(Date.now());
   const isLoggedIn = useRef(null);
-
-  const getHealthStatus = async () => {
-    try {
-      const response = await fetch(`${urlBasePath2}/health`, {
-        method: "GET",
-      });
-      const result = await response.json();
-    } catch (err) {
-      console.error(err);
-    } finally {
-      if (healthTimeout.current) {
-        clearTimeout(healthTimeout.current);
-      }
-
-      healthTimeout.current = setTimeout(
-        () => {
-          healthTimeout.current = null;
-          getHealthStatus();
-        },
-        2 * 60 * 1000,
-      );
-    }
-  };
 
   const verifyAuthentication = async () => {
     setIsInitialLoading(true);
@@ -141,7 +114,6 @@ const UserProvider = ({ children }) => {
   };
 
   useEffect(() => {
-    // getHealthStatus();
     refreshToken();
 
     window.addEventListener("visibilitychange", handleFocusChange);

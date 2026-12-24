@@ -14,7 +14,7 @@ function AiSummaryBtn({ blog }) {
           <path d="m12 3 1.9 5.8L20 11l-6.1 2.2L12 19l-2-5.8L4 11l6-2.2L12 3Z" strokeLinejoin="round" />
           <path d="m19 14 1.1 2.9L23 18l-2.9 1.1L19 22l-1.1-2.9L15 18l2.9-1.1L19 14Z" />
         </svg>
-        <span>AI Summary</span>
+        <span className="color-3">AI Summary</span>
       </button>
       {isOpen && <BlogSummary blog={blog} fullSummary={fullSummary} setFullSummary={setFullSummary} handleClose={handleClose} />}
     </>

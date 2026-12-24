@@ -14,7 +14,7 @@ function EngagementGraph({ isLoading, stats, totalResponders, totalClappers }) {
       <div
         className="custom-py-2 custom-px-2 border-radius-1 flex flex-col custom-gap-1 boxShadow11"
         style={{
-          background: "#fff",
+          background: "var(--bg-color-8)",
           borderRadius: "6px",
         }}
       >
@@ -110,7 +110,7 @@ function EngagementGraph({ isLoading, stats, totalResponders, totalClappers }) {
           <div className="w-full height91">
             <ResponsiveContainer width="100%" height="100%">
               <BarChart data={stats}>
-                <CartesianGrid stroke="#f1f1f2" />
+                <CartesianGrid stroke="var(--border-5)" />
 
                 <XAxis dataKey="name" tick={{ fontSize: 12 }} />
                 <YAxis tick={{ fontSize: 12 }} allowDecimals={false} />
