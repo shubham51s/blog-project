@@ -6,6 +6,7 @@ import ProfileHeaderComp from "./ProfileComp";
 import { UserContext } from "../../../context/userContext";
 import { FiMenu } from "react-icons/fi";
 import Notification from "./Notification";
+import ThemeToggle from "../ThemeToggle";
 
 function HeaderComp() {
   const { setIsShowMenu, isShowMenu } = useContext(UserContext);
@@ -47,6 +48,7 @@ function HeaderComp() {
             </Link>
           </div>
         </div>
+        <ThemeToggle />
         <div>
           <Notification />
         </div>

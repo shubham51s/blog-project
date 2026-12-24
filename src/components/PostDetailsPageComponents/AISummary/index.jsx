@@ -77,7 +77,7 @@ function BlogSummary({ blog, fullSummary, setFullSummary, handleClose }) {
               <img src={aiImg} className="w-[70%] h-[70%]" />
             </div>
             <div>
-              <h2 id="summary-title" className="text-base font-semibold tracking-tight text-stone-900">
+              <h2 id="summary-title" className="text-base font-semibold tracking-tight color1">
                 AI Summary
               </h2>
               <p className="mt-0.5 text-xs text-stone-500">The key ideas, at a glance</p>
@@ -112,7 +112,7 @@ function BlogSummary({ blog, fullSummary, setFullSummary, handleClose }) {
                 <span className="rounded-full bg-emerald-50 px-2.5 py-1 text-xs font-medium text-emerald-800">Article summary</span>
                 {status === "typing" && <span className="text-xs text-stone-400">Generating...</span>}
               </div>
-              <p aria-live="polite" className="whitespace-pre-wrap text-[15px] leading-7 text-stone-700">
+              <p aria-live="polite" className="whitespace-pre-wrap text-[15px] leading-7 color14">
                 {visibleSummary}
                 {status === "typing" && <span className="ml-0.5 inline-block h-4 w-0.5 translate-y-0.5 animate-pulse bg-emerald-700" aria-hidden="true" />}
               </p>

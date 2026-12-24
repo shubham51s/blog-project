@@ -9861,3 +9861,183 @@ img {
 .ask-bg-skeleton {
   background-color: var(--border-9);
 }
+
+/* dark theme */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  background: #121212;
+  --bg-color-8: #121212;
+  --bg-color-2: #1e1e1e;
+  --bg-color-10: #1e1e1e;
+  --bg-color-14: #1e1e1e;
+  --bg-color-11: #2a2a2a;
+  --bg-color-1: #3a3a3a;
+  --bg-color-3: #3a3a3a;
+  --bg-color-9: #3a3a3a;
+  --bg-color-4: rgba(18, 18, 18, 0.9);
+  --bg-color-13: rgba(18, 18, 18, 0.95);
+  --bg-color-6: rgba(0, 0, 0, 0.7);
+  --bg-color-12: #1f3a56;
+  --bg-color-17: #33302f;
+  --bg-color-18: #1c2b1c;
+  --txt-color-1: #e6e6e6;
+  --txt-color-3: #e6e6e6;
+  --text-color-6: #e6e6e6;
+  --text-color-11: #e6e6e6;
+  --text-color-16: #e6e6e6;
+  --text-color-13: #c4c4c4;
+  --text-color-14: #c4c4c4;
+  --txt-color-4: #a8a8a8;
+  --text-color-10: #a8a8a8;
+  --text-color-15: #a8a8a8;
+  --border-1: #cfcfcf;
+  --border-2: #cfcfcf;
+  --border-3: #cfcfcf;
+  --border-8: #cfcfcf;
+  --border-5: #2f2f2f;
+  --border-9: #2f2f2f;
+  --border-14: #2f2f2f;
+  --border-4: rgba(18, 18, 18, 0.8);
+  --border-6: rgba(18, 18, 18, 0.8);
+  --border-7: rgba(18, 18, 18, 0.8);
+  --border-10: rgba(255, 255, 255, 0.08);
+  --border-11: rgba(255, 255, 255, 0.2);
+  --border-13: rgba(255, 255, 255, 0.2);
+  --border-15: rgba(255, 255, 255, 0.2);
+  --border-16: rgba(255, 255, 255, 0.35);
+  --box-shadow-1: rgba(0, 0, 0, 0.6);
+  --box-shadow-2: #2a2a2a;
+}
+
+:root[data-theme="dark"] body {
+  color: #e6e6e6;
+}
+
+:root[data-theme="dark"] .bg-gradient-1 {
+  background: linear-gradient(90deg, rgba(18, 18, 18, 0) 0%, rgba(18, 18, 18, .9) 50%, #121212 75%);
+}
+
+:root[data-theme="dark"] .bg-gradient-2 {
+  background: linear-gradient(270deg, rgba(18, 18, 18, 0) 0%, rgba(18, 18, 18, .9) 50%, #121212 75%);
+}
+
+:root[data-theme="dark"] .ai-summary-button,
+:root[data-theme="dark"] .ai-summary-button::after {
+  background: #1e1e1e;
+}
+
+:root[data-theme="dark"] .boxShadow8 {
+  box-shadow: 0 1px 4px #000;
+}
+
+:root[data-theme="dark"] .boxShadow10 {
+  box-shadow: #2f2f2f 0 -1px 0 inset;
+}
+
+:root[data-theme="dark"] .react-loading-skeleton {
+  --base-color: #222;
+  --highlight-color: #333;
+}
+
+:root[data-theme="dark"] .custom-select .select__control,
+:root[data-theme="dark"] .custom-select .select__menu {
+  background: #1e1e1e;
+  color: #e6e6e6;
+}
+
+:root[data-theme="dark"] .custom-select .select__single-value,
+:root[data-theme="dark"] .custom-select .select__input-container {
+  color: #e6e6e6;
+}
+
+:root[data-theme="dark"] .custom-select .select__option--is-focused {
+  background: #2a2a2a;
+}
+
+:root[data-theme="dark"] .bg-\[\#F2F2F2\] {
+  background-color: #2a2a2a;
+}
+
+:root[data-theme="dark"] .hover\:bg-\[\#f2f2f2\]:hover {
+  background-color: #2a2a2a;
+}
+
+:root[data-theme="dark"] .hover\:bg-\[\#ede6e6\]:hover {
+  background-color: #33302f;
+}
+
+:root[data-theme="dark"] .bg-\[\#e5f2ff\] {
+  background-color: #172a3f;
+}
+
+:root[data-theme="dark"] .bg-\[\#fffae1\] {
+  background-color: #352d12;
+}
+
+:root[data-theme="dark"] .bg-\[\#e8f3e8\] {
+  background-color: #1c2b1c;
+}
+
+:root[data-theme="dark"] .bg-white {
+  background-color: #1e1e1e;
+}
+
+:root[data-theme="dark"] .bg-gray-50 {
+  background-color: #2a2a2a;
+}
+
+:root[data-theme="dark"] .bg-gray-100 {
+  background-color: #2a2a2a;
+}
+
+:root[data-theme="dark"] .bg-neutral-200 {
+  background-color: #333;
+}
+
+:root[data-theme="dark"] .hover\:bg-gray-300:hover {
+  background-color: #3a3a3a;
+}
+
+:root[data-theme="dark"] .hover\:text-black:hover {
+  color: #fff;
+}
+
+:root[data-theme="dark"] .text-gray-900 {
+  color: #e6e6e6;
+}
+
+:root[data-theme="dark"] .text-neutral-900 {
+  color: #e6e6e6;
+}
+
+:root[data-theme="dark"] .text-gray-600 {
+  color: #a8a8a8;
+}
+
+:root[data-theme="dark"] .text-gray-700 {
+  color: #a8a8a8;
+}
+
+:root[data-theme="dark"] .text-neutral-600 {
+  color: #a8a8a8;
+}
+
+:root[data-theme="dark"] .text-neutral-400 {
+  color: #a8a8a8;
+}
+
+:root[data-theme="dark"] .border-gray-200 {
+  border-color: #2f2f2f;
+}
+
+:root[data-theme="dark"] .border-gray-500 {
+  border-color: #2f2f2f;
+}
+
+:root[data-theme="dark"] .border-white:not(.animate-spin, .animate-spin *, [class*="border-t-0"]) {
+  border-color: #121212;
+}
+
+:root[data-theme="dark"] .bg-black {
+  background-color: #3a3a3a;
+}

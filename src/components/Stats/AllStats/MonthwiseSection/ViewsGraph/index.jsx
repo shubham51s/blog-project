@@ -14,7 +14,7 @@ function ViewsGraph({ isLoading, stats, selected }) {
       <div
         className="custom-py-2 custom-px-2 border-radius-1 flex flex-col custom-gap-1 boxShadow11"
         style={{
-          background: "#fff",
+          background: "var(--bg-color-8)",
           borderRadius: "6px",
         }}
       >
@@ -51,7 +51,7 @@ function ViewsGraph({ isLoading, stats, selected }) {
         <div className="w-full height89">
           <ResponsiveContainer width="100%" height="100%">
             <AreaChart data={stats}>
-              <CartesianGrid vertical={true} stroke="#f1f1f2" horizontal={true} strokeDasharray="0" />
+              <CartesianGrid vertical={true} stroke="var(--border-5)" horizontal={true} strokeDasharray="0" />
 
               <XAxis dataKey="date" tick={{ fontSize: 12 }} />
               <YAxis tick={{ fontSize: 12 }} allowDecimals={false} />

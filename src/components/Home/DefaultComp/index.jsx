@@ -37,7 +37,7 @@ function UnauthenticatedHome() {
   return (
     <div className="w-screen h-screen flex flex-col font-normal custom-bg-2">
       <div className="grow shrink-0 basis-auto overflow-hidden custom-min-h-1 flex flex-col">
-        <div className="transition-colors duration-300 ease-linear bdr-1 custom-bdr-3 w-full">
+        <div className="transition-colors duration-300 ease-linear bdr-1 custom-bdr-3 w-full" style={{ borderLeft: 0, borderRight: 0 }}>
           <div className="flex justify-center">
             <div className="my-0 custom-m-x-1 w-full">
               <div className="flex custom-h-1 custom-p-y-1 px-0 items-center">
